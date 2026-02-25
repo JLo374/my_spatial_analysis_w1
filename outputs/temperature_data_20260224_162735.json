@@ -1,0 +1,2570 @@
+[
+  {
+    "station_id": "466940",
+    "station_name": "基隆",
+    "latitude": 25.135104,
+    "longitude": 121.732242,
+    "temperature": 20.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "466900",
+    "station_name": "淡水",
+    "latitude": 25.166664,
+    "longitude": 121.440672,
+    "temperature": 20.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "466881",
+    "station_name": "新北",
+    "latitude": 24.96099,
+    "longitude": 121.516977,
+    "temperature": 24.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "466930",
+    "station_name": "陽明山",
+    "latitude": 25.163858,
+    "longitude": 121.536313,
+    "temperature": 18.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "466910",
+    "station_name": "鞍部",
+    "latitude": 25.184365,
+    "longitude": 121.521495,
+    "temperature": 16.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467571",
+    "station_name": "新竹",
+    "latitude": 24.830335,
+    "longitude": 121.006343,
+    "temperature": 23.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467490",
+    "station_name": "臺中",
+    "latitude": 24.147494,
+    "longitude": 120.675919,
+    "temperature": 23.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C0FA30",
+    "station_name": "梧棲",
+    "latitude": 24.257753,
+    "longitude": 120.515211,
+    "temperature": 21.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467350",
+    "station_name": "澎湖",
+    "latitude": 23.56722,
+    "longitude": 119.554987,
+    "temperature": 22.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467650",
+    "station_name": "日月潭",
+    "latitude": 23.883099,
+    "longitude": 120.899911,
+    "temperature": 19.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467530",
+    "station_name": "阿里山",
+    "latitude": 23.509984,
+    "longitude": 120.805129,
+    "temperature": 11.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467550",
+    "station_name": "玉山",
+    "latitude": 23.488964,
+    "longitude": 120.951318,
+    "temperature": 6.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467480",
+    "station_name": "嘉義",
+    "latitude": 23.497684,
+    "longitude": 120.424796,
+    "temperature": 24.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467410",
+    "station_name": "臺南",
+    "latitude": 22.995039,
+    "longitude": 120.196846,
+    "temperature": 25.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467441",
+    "station_name": "高雄",
+    "latitude": 22.732201,
+    "longitude": 120.304459,
+    "temperature": 26.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467590",
+    "station_name": "恆春",
+    "latitude": 22.0057,
+    "longitude": 120.738326,
+    "temperature": 27.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467080",
+    "station_name": "宜蘭",
+    "latitude": 24.765773,
+    "longitude": 121.748322,
+    "temperature": 24.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "466990",
+    "station_name": "花蓮",
+    "latitude": 23.976933,
+    "longitude": 121.605126,
+    "temperature": 25.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467610",
+    "station_name": "成功",
+    "latitude": 23.099296,
+    "longitude": 121.36534,
+    "temperature": 25.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467660",
+    "station_name": "臺東",
+    "latitude": 22.754017,
+    "longitude": 121.146522,
+    "temperature": 26.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467540",
+    "station_name": "大武",
+    "latitude": 22.357523,
+    "longitude": 120.895703,
+    "temperature": 26.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467620",
+    "station_name": "蘭嶼",
+    "latitude": 22.038737,
+    "longitude": 121.55041,
+    "temperature": 24.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "466950",
+    "station_name": "彭佳嶼",
+    "latitude": 25.629774,
+    "longitude": 122.071474,
+    "temperature": 19.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467300",
+    "station_name": "東吉島",
+    "latitude": 23.258999,
+    "longitude": 119.659533,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467420",
+    "station_name": "永康",
+    "latitude": 23.040146,
+    "longitude": 120.228623,
+    "temperature": 26.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2W030",
+    "station_name": "金門(東)",
+    "latitude": 24.450074,
+    "longitude": 118.443627,
+    "temperature": 16.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "466920",
+    "station_name": "臺北",
+    "latitude": 25.039439,
+    "longitude": 121.506628,
+    "temperature": 24.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A0G720",
+    "station_name": "彰師大",
+    "latitude": 24.08314,
+    "longitude": 120.548508,
+    "temperature": 22.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A0Z080",
+    "station_name": "合歡山",
+    "latitude": 24.144972,
+    "longitude": 121.276071,
+    "temperature": 5.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467110",
+    "station_name": "金門",
+    "latitude": 24.408942,
+    "longitude": 118.281127,
+    "temperature": 16.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467990",
+    "station_name": "馬祖",
+    "latitude": 26.171145,
+    "longitude": 119.914855,
+    "temperature": 15.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A0K420",
+    "station_name": "麥寮",
+    "latitude": 23.800517,
+    "longitude": 120.209572,
+    "temperature": 22.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467050",
+    "station_name": "新屋",
+    "latitude": 25.008484,
+    "longitude": 121.039271,
+    "temperature": 21.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A2K570",
+    "station_name": "古坑(花卉中心)",
+    "latitude": 23.6353,
+    "longitude": 120.54428,
+    "temperature": 23.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAAH60",
+    "station_name": "大安森林",
+    "latitude": 25.031331,
+    "longitude": 121.528056,
+    "temperature": 23.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAHA00",
+    "station_name": "消防署訓練中心",
+    "latitude": 23.82313,
+    "longitude": 120.7148,
+    "temperature": 23.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467270",
+    "station_name": "田中",
+    "latitude": 23.875561,
+    "longitude": 120.573149,
+    "temperature": 23.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAC040",
+    "station_name": "拉拉山",
+    "latitude": 24.7011,
+    "longitude": 121.418933,
+    "temperature": 13.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAW010",
+    "station_name": "東引",
+    "latitude": 26.360539,
+    "longitude": 120.475308,
+    "temperature": 14.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAP070",
+    "station_name": "高雄燈塔",
+    "latitude": 22.616364,
+    "longitude": 120.256631,
+    "temperature": 26.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A0F010",
+    "station_name": "武陵",
+    "latitude": 24.354609,
+    "longitude": 121.300112,
+    "temperature": 16.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467280",
+    "station_name": "後龍",
+    "latitude": 24.650318,
+    "longitude": 120.823641,
+    "temperature": 21.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "467290",
+    "station_name": "古坑",
+    "latitude": 23.635401,
+    "longitude": 120.543769,
+    "temperature": 23.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2C410",
+    "station_name": "中央大學",
+    "latitude": 24.969417,
+    "longitude": 121.176946,
+    "temperature": 22.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A0A460",
+    "station_name": "文化大學",
+    "latitude": 25.137855,
+    "longitude": 121.531657,
+    "temperature": 20.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A0A010",
+    "station_name": "臺灣大學",
+    "latitude": 25.01606,
+    "longitude": 121.531193,
+    "temperature": 24.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72S200",
+    "station_name": "班鳩分場",
+    "latitude": 22.831307,
+    "longitude": 121.069619,
+    "temperature": 23.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72S590",
+    "station_name": "賓朗果園",
+    "latitude": 22.815668,
+    "longitude": 121.063204,
+    "temperature": 23.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "82S580",
+    "station_name": "臺東茶改",
+    "latitude": 22.909476,
+    "longitude": 121.12206,
+    "temperature": 24.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "U2H480",
+    "station_name": "臺大溪頭",
+    "latitude": 23.672071,
+    "longitude": 120.790065,
+    "temperature": 15.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72G600",
+    "station_name": "臺中農改",
+    "latitude": 24.004779,
+    "longitude": 120.526236,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72K220",
+    "station_name": "雲林分場",
+    "latitude": 23.636304,
+    "longitude": 120.469202,
+    "temperature": 24.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72N100",
+    "station_name": "臺南農改",
+    "latitude": 23.062242,
+    "longitude": 120.334096,
+    "temperature": 26.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72V140",
+    "station_name": "旗南農改",
+    "latitude": 22.859612,
+    "longitude": 120.508583,
+    "temperature": 26.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72Q010",
+    "station_name": "高雄農改",
+    "latitude": 22.711084,
+    "longitude": 120.517814,
+    "temperature": 28.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "B2E890",
+    "station_name": "新竹畜試",
+    "latitude": 24.529569,
+    "longitude": 120.762788,
+    "temperature": 20.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72C440",
+    "station_name": "桃園農改",
+    "latitude": 24.952721,
+    "longitude": 121.022375,
+    "temperature": 22.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72D080",
+    "station_name": "五峰站",
+    "latitude": 24.613978,
+    "longitude": 121.148983,
+    "temperature": 15.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "82C160",
+    "station_name": "茶改場",
+    "latitude": 24.910258,
+    "longitude": 121.17713,
+    "temperature": 21.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A2C560",
+    "station_name": "農工中心",
+    "latitude": 24.987706,
+    "longitude": 121.231626,
+    "temperature": 22.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "82A750",
+    "station_name": "文山茶改",
+    "latitude": 24.957588,
+    "longitude": 121.623022,
+    "temperature": 21.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72U480",
+    "station_name": "蘭陽分場",
+    "latitude": 24.688121,
+    "longitude": 121.708402,
+    "temperature": 24.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "K2E360",
+    "station_name": "苗栗農改",
+    "latitude": 24.497488,
+    "longitude": 120.82093,
+    "temperature": 21.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "K2E710",
+    "station_name": "大湖分場",
+    "latitude": 24.42463,
+    "longitude": 120.863657,
+    "temperature": 21.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "K2F750",
+    "station_name": "種苗繁殖",
+    "latitude": 24.227737,
+    "longitude": 120.792753,
+    "temperature": 20.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "82H840",
+    "station_name": "凍頂茶改",
+    "latitude": 23.76429,
+    "longitude": 120.732364,
+    "temperature": 21.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "82H320",
+    "station_name": "魚池茶改",
+    "latitude": 23.877382,
+    "longitude": 120.905442,
+    "temperature": 19.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "G2L020",
+    "station_name": "嘉義農試",
+    "latitude": 23.486776,
+    "longitude": 120.465684,
+    "temperature": 24.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72M360",
+    "station_name": "義竹分場",
+    "latitude": 23.362432,
+    "longitude": 120.271244,
+    "temperature": 25.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "B2N890",
+    "station_name": "畜試所",
+    "latitude": 23.060713,
+    "longitude": 120.328308,
+    "temperature": 26.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "G2P820",
+    "station_name": "鳳山農試",
+    "latitude": 22.648354,
+    "longitude": 120.34801,
+    "temperature": 26.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "B2Q810",
+    "station_name": "恆春畜試",
+    "latitude": 21.947348,
+    "longitude": 120.794139,
+    "temperature": 26.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72T250",
+    "station_name": "花蓮農改",
+    "latitude": 23.977028,
+    "longitude": 121.555752,
+    "temperature": 24.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "E2H360",
+    "station_name": "蓮華池",
+    "latitude": 23.920106,
+    "longitude": 120.877136,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72HA00",
+    "station_name": "埔里分場",
+    "latitude": 23.904982,
+    "longitude": 120.955222,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "U2HA30",
+    "station_name": "臺大和社",
+    "latitude": 23.592633,
+    "longitude": 120.880744,
+    "temperature": 22.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "U2HA40",
+    "station_name": "臺大內茅埔",
+    "latitude": 23.691497,
+    "longitude": 120.842992,
+    "temperature": 22.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "G2M350",
+    "station_name": "溪口農場",
+    "latitude": 23.587406,
+    "longitude": 120.399994,
+    "temperature": 24.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "E2K600",
+    "station_name": "四湖植物園",
+    "latitude": 23.678718,
+    "longitude": 120.155296,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "G2F820",
+    "station_name": "農業試驗所",
+    "latitude": 24.033022,
+    "longitude": 120.679986,
+    "temperature": 23.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72M700",
+    "station_name": "嘉義分場",
+    "latitude": 23.418608,
+    "longitude": 120.274941,
+    "temperature": 24.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72N240",
+    "station_name": "七股研究中心",
+    "latitude": 23.083472,
+    "longitude": 120.054792,
+    "temperature": 24.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "42HA10",
+    "station_name": "萬大發電廠",
+    "latitude": 23.980611,
+    "longitude": 121.131497,
+    "temperature": 20.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "12Q970",
+    "station_name": "東港工作站",
+    "latitude": 22.481778,
+    "longitude": 120.458017,
+    "temperature": 26.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "12J990",
+    "station_name": "口湖工作站",
+    "latitude": 23.591722,
+    "longitude": 120.172281,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "12Q980",
+    "station_name": "恆春工作站",
+    "latitude": 22.081478,
+    "longitude": 120.706406,
+    "temperature": 27.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "V2K610",
+    "station_name": "大庄合作社",
+    "latitude": 23.80855,
+    "longitude": 120.359808,
+    "temperature": 22.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "E2S980",
+    "station_name": "太麻里(1)",
+    "latitude": 22.600724,
+    "longitude": 120.971991,
+    "temperature": 24.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "E2S960",
+    "station_name": "太麻里(2)",
+    "latitude": 22.599802,
+    "longitude": 120.9897,
+    "temperature": 26.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72AI40",
+    "station_name": "桃改臺北",
+    "latitude": 24.946279,
+    "longitude": 121.378755,
+    "temperature": 23.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "E2HA20",
+    "station_name": "畢祿溪站",
+    "latitude": 24.22873,
+    "longitude": 121.300362,
+    "temperature": 13.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A2N290",
+    "station_name": "蘭花園區",
+    "latitude": 23.342018,
+    "longitude": 120.371562,
+    "temperature": 25.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "B2U990",
+    "station_name": "宜蘭畜試",
+    "latitude": 24.670842,
+    "longitude": 121.824362,
+    "temperature": 25.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "A2K630",
+    "station_name": "雲林臺大",
+    "latitude": 23.732381,
+    "longitude": 120.415777,
+    "temperature": 22.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "E2P980",
+    "station_name": "六龜林試",
+    "latitude": 22.993482,
+    "longitude": 120.637645,
+    "temperature": 26.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "V2C260",
+    "station_name": "八德蔬果",
+    "latitude": 24.980279,
+    "longitude": 121.27356,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "72D680",
+    "station_name": "新埔工作站",
+    "latitude": 24.836,
+    "longitude": 121.058,
+    "temperature": 22.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "G2AI50",
+    "station_name": "台農院關渡站",
+    "latitude": 25.117528,
+    "longitude": 121.483769,
+    "temperature": 23.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAH030",
+    "station_name": "茶改場竹圍站",
+    "latitude": 23.861844,
+    "longitude": 120.629392,
+    "temperature": 21.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN130",
+    "station_name": "水試所海水繁養殖中心",
+    "latitude": 23.122553,
+    "longitude": 120.071594,
+    "temperature": 23.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL110",
+    "station_name": "布袋國中",
+    "latitude": 23.360676,
+    "longitude": 120.17216,
+    "temperature": 23.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG100",
+    "station_name": "王功漁港",
+    "latitude": 23.969984,
+    "longitude": 120.317718,
+    "temperature": 22.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN140",
+    "station_name": "六官養殖協會",
+    "latitude": 23.230568,
+    "longitude": 120.29153,
+    "temperature": 25.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M960",
+    "station_name": "外寮",
+    "latitude": 23.564411,
+    "longitude": 120.657572,
+    "temperature": 17.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M970",
+    "station_name": "碧湖",
+    "latitude": 23.570397,
+    "longitude": 120.616047,
+    "temperature": 17.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2R170",
+    "station_name": "屏東",
+    "latitude": 22.662048,
+    "longitude": 120.485974,
+    "temperature": 27.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2V310",
+    "station_name": "美濃",
+    "latitude": 22.900567,
+    "longitude": 120.511,
+    "temperature": 26.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M980",
+    "station_name": "安和",
+    "latitude": 23.515523,
+    "longitude": 120.30782,
+    "temperature": 23.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M990",
+    "station_name": "大巃頂",
+    "latitude": 23.556466,
+    "longitude": 120.606275,
+    "temperature": 17.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2N170",
+    "station_name": "茅港尾",
+    "latitude": 23.207857,
+    "longitude": 120.254311,
+    "temperature": 24.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2R980",
+    "station_name": "竹田國中",
+    "latitude": 22.617101,
+    "longitude": 120.516069,
+    "temperature": 29.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2R990",
+    "station_name": "泰武",
+    "latitude": 22.608649,
+    "longitude": 120.689598,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TA60",
+    "station_name": "六十石",
+    "latitude": 23.226575,
+    "longitude": 121.310513,
+    "temperature": 19.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TA70",
+    "station_name": "赤科坪",
+    "latitude": 23.400655,
+    "longitude": 121.383571,
+    "temperature": 19.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2UC10",
+    "station_name": "出水溪",
+    "latitude": 24.617617,
+    "longitude": 121.644058,
+    "temperature": 20.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2UC20",
+    "station_name": "長嶺",
+    "latitude": 24.710732,
+    "longitude": 121.603419,
+    "temperature": 21.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2E980",
+    "station_name": "和興",
+    "latitude": 24.507081,
+    "longitude": 120.914833,
+    "temperature": 18.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2E990",
+    "station_name": "新坪頂",
+    "latitude": 24.303773,
+    "longitude": 120.849231,
+    "temperature": 19.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9Y0",
+    "station_name": "松茗",
+    "latitude": 23.818463,
+    "longitude": 120.642632,
+    "temperature": 20.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2RA10",
+    "station_name": "大新",
+    "latitude": 22.677362,
+    "longitude": 120.569824,
+    "temperature": 27.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TA90",
+    "station_name": "加納納",
+    "latitude": 23.468223,
+    "longitude": 121.351754,
+    "temperature": 24.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TB30",
+    "station_name": "吉安",
+    "latitude": 23.947182,
+    "longitude": 121.539883,
+    "temperature": 24.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K290",
+    "station_name": "崙內",
+    "latitude": 23.697001,
+    "longitude": 120.347887,
+    "temperature": 23.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K300",
+    "station_name": "鹿南",
+    "latitude": 23.640303,
+    "longitude": 120.355481,
+    "temperature": 23.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K250",
+    "station_name": "崙背",
+    "latitude": 23.757278,
+    "longitude": 120.310803,
+    "temperature": 22.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K280",
+    "station_name": "四湖",
+    "latitude": 23.632147,
+    "longitude": 120.219053,
+    "temperature": 23.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2X060",
+    "station_name": "下營",
+    "latitude": 23.228563,
+    "longitude": 120.248201,
+    "temperature": 25.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2S9B0",
+    "station_name": "利吉",
+    "latitude": 22.864264,
+    "longitude": 121.146788,
+    "temperature": 24.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2S9A0",
+    "station_name": "北份子寮",
+    "latitude": 22.787412,
+    "longitude": 121.070064,
+    "temperature": 25.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2SD50",
+    "station_name": "順那",
+    "latitude": 23.043467,
+    "longitude": 121.285235,
+    "temperature": 25.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2SD70",
+    "station_name": "二層坪",
+    "latitude": 22.942853,
+    "longitude": 121.160303,
+    "temperature": 25.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2SD60",
+    "station_name": "明峰",
+    "latitude": 22.868903,
+    "longitude": 121.110178,
+    "temperature": 23.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2SD80",
+    "station_name": "再來山",
+    "latitude": 23.345518,
+    "longitude": 121.433115,
+    "temperature": 23.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TB80",
+    "station_name": "庄子底",
+    "latitude": 23.719744,
+    "longitude": 121.486249,
+    "temperature": 25.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TB90",
+    "station_name": "長橋",
+    "latitude": 23.689203,
+    "longitude": 121.453731,
+    "temperature": 25.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TB50",
+    "station_name": "麻汝",
+    "latitude": 23.427345,
+    "longitude": 121.38547,
+    "temperature": 26.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TB70",
+    "station_name": "達谷寮",
+    "latitude": 23.381804,
+    "longitude": 121.351573,
+    "temperature": 26.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2TB60",
+    "station_name": "南安",
+    "latitude": 23.299981,
+    "longitude": 121.253469,
+    "temperature": 25.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2G9C0",
+    "station_name": "埔南",
+    "latitude": 23.992991,
+    "longitude": 120.461546,
+    "temperature": 22.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2G9E0",
+    "station_name": "移民庄",
+    "latitude": 23.980148,
+    "longitude": 120.394687,
+    "temperature": 22.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K310",
+    "station_name": "港尾布雞",
+    "latitude": 23.750092,
+    "longitude": 120.376263,
+    "temperature": 22.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M9A0",
+    "station_name": "大華",
+    "latitude": 23.484171,
+    "longitude": 120.6668,
+    "temperature": 19.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M9D0",
+    "station_name": "何竹子腳",
+    "latitude": 23.538166,
+    "longitude": 120.373918,
+    "temperature": 23.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M9C0",
+    "station_name": "紫雲",
+    "latitude": 23.496678,
+    "longitude": 120.532142,
+    "temperature": 24.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M9E0",
+    "station_name": "旺來山",
+    "latitude": 23.556913,
+    "longitude": 120.478349,
+    "temperature": 23.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M9B0",
+    "station_name": "西興",
+    "latitude": 23.244571,
+    "longitude": 120.568077,
+    "temperature": 26.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2N190",
+    "station_name": "烏樹",
+    "latitude": 23.32569,
+    "longitude": 120.361793,
+    "temperature": 25.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2N180",
+    "station_name": "鹿陶洋",
+    "latitude": 23.145019,
+    "longitude": 120.475434,
+    "temperature": 28.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2V920",
+    "station_name": "匏子寮",
+    "latitude": 23.050824,
+    "longitude": 120.54511,
+    "temperature": 26.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2V580",
+    "station_name": "瑞山",
+    "latitude": 22.904811,
+    "longitude": 120.42617,
+    "temperature": 26.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2R9A0",
+    "station_name": "高士國小",
+    "latitude": 22.127335,
+    "longitude": 120.838508,
+    "temperature": 25.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M530",
+    "station_name": "奮起湖",
+    "latitude": 23.495674,
+    "longitude": 120.691142,
+    "temperature": 16.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M810",
+    "station_name": "里佳",
+    "latitude": 23.390899,
+    "longitude": 120.708543,
+    "temperature": 18.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2C590",
+    "station_name": "觀音",
+    "latitude": 25.028835,
+    "longitude": 121.145094,
+    "temperature": 22.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2E420",
+    "station_name": "竹南",
+    "latitude": 24.710737,
+    "longitude": 120.880772,
+    "temperature": 21.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2E430",
+    "station_name": "南庄",
+    "latitude": 24.603539,
+    "longitude": 120.992023,
+    "temperature": 20.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2W230",
+    "station_name": "畜試所澎湖",
+    "latitude": 23.630055,
+    "longitude": 119.505094,
+    "temperature": 22.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2E880",
+    "station_name": "三義",
+    "latitude": 24.407236,
+    "longitude": 120.741644,
+    "temperature": 18.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2FA00",
+    "station_name": "烏石坑",
+    "latitude": 24.275269,
+    "longitude": 120.939447,
+    "temperature": 17.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2F9A0",
+    "station_name": "中竹林",
+    "latitude": 24.105556,
+    "longitude": 120.743333,
+    "temperature": 20.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2G840",
+    "station_name": "北斗",
+    "latitude": 23.879222,
+    "longitude": 120.506528,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H950",
+    "station_name": "中寮",
+    "latitude": 23.886278,
+    "longitude": 120.758528,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2I090",
+    "station_name": "鳳凰",
+    "latitude": 23.729722,
+    "longitude": 120.779167,
+    "temperature": 17.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2F860",
+    "station_name": "梨山",
+    "latitude": 24.245,
+    "longitude": 121.237667,
+    "temperature": 11.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K240",
+    "station_name": "草嶺",
+    "latitude": 23.597319,
+    "longitude": 120.685342,
+    "temperature": 16.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2E520",
+    "station_name": "大湖",
+    "latitude": 24.4167,
+    "longitude": 120.862694,
+    "temperature": 21.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2F000",
+    "station_name": "大肚",
+    "latitude": 24.154667,
+    "longitude": 120.564,
+    "temperature": 20.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2E540",
+    "station_name": "龍溪",
+    "latitude": 24.608056,
+    "longitude": 120.775556,
+    "temperature": 21.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2F930",
+    "station_name": "大甲",
+    "latitude": 24.349917,
+    "longitude": 120.632361,
+    "temperature": 22.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2G870",
+    "station_name": "芳苑",
+    "latitude": 23.924,
+    "longitude": 120.311861,
+    "temperature": 22.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2G640",
+    "station_name": "鹿港",
+    "latitude": 24.076944,
+    "longitude": 120.422222,
+    "temperature": 22.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M910",
+    "station_name": "嘉義大學",
+    "latitude": 23.473087,
+    "longitude": 120.477795,
+    "temperature": 24.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2O950",
+    "station_name": "安南",
+    "latitude": 23.078333,
+    "longitude": 120.136667,
+    "temperature": 24.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M410",
+    "station_name": "馬頭山",
+    "latitude": 23.326389,
+    "longitude": 120.573611,
+    "temperature": 25.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2O810",
+    "station_name": "曾文",
+    "latitude": 23.221472,
+    "longitude": 120.489222,
+    "temperature": 27.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2O930",
+    "station_name": "玉井",
+    "latitude": 23.127833,
+    "longitude": 120.452472,
+    "temperature": 29.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2V260",
+    "station_name": "月眉",
+    "latitude": 22.972778,
+    "longitude": 120.531778,
+    "temperature": 27.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2V250",
+    "station_name": "甲仙",
+    "latitude": 23.081667,
+    "longitude": 120.5825,
+    "temperature": 27.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2N160",
+    "station_name": "西拉雅風管處",
+    "latitude": 23.191241,
+    "longitude": 120.327209,
+    "temperature": 26.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2A920",
+    "station_name": "富貴角",
+    "latitude": 25.265556,
+    "longitude": 121.557278,
+    "temperature": 21.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2A880",
+    "station_name": "福隆",
+    "latitude": 25.019167,
+    "longitude": 121.934167,
+    "temperature": 22.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2A540",
+    "station_name": "四堵",
+    "latitude": 24.894394,
+    "longitude": 121.737519,
+    "temperature": 20.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2A560",
+    "station_name": "福山",
+    "latitude": 24.778333,
+    "longitude": 121.494583,
+    "temperature": 20.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2D720",
+    "station_name": "關西工作站",
+    "latitude": 24.759045,
+    "longitude": 121.176589,
+    "temperature": 21.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2D730",
+    "station_name": "寶山農場",
+    "latitude": 24.734205,
+    "longitude": 120.967953,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9K0",
+    "station_name": "屯原",
+    "latitude": 24.069754,
+    "longitude": 121.201235,
+    "temperature": 12.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2G980",
+    "station_name": "田頭村",
+    "latitude": 23.828053,
+    "longitude": 120.436042,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K610",
+    "station_name": "草嶺石壁",
+    "latitude": 23.604239,
+    "longitude": 120.699612,
+    "temperature": 17.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2F990",
+    "station_name": "摩天嶺",
+    "latitude": 24.324225,
+    "longitude": 120.928649,
+    "temperature": 16.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M920",
+    "station_name": "朴子農改",
+    "latitude": 23.47164,
+    "longitude": 120.251277,
+    "temperature": 24.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M620",
+    "station_name": "瑞里",
+    "latitude": 23.546903,
+    "longitude": 120.667039,
+    "temperature": 16.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2A660",
+    "station_name": "瑞芳",
+    "latitude": 25.114861,
+    "longitude": 121.792639,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2A650",
+    "station_name": "火燒寮",
+    "latitude": 25.004411,
+    "longitude": 121.734572,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9W0",
+    "station_name": "大坪頂農水",
+    "latitude": 24.044894,
+    "longitude": 120.92463,
+    "temperature": 20.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K620",
+    "station_name": "馬光農場",
+    "latitude": 23.723205,
+    "longitude": 120.370739,
+    "temperature": 22.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2FB50",
+    "station_name": "出雲",
+    "latitude": 24.208236,
+    "longitude": 120.894632,
+    "temperature": 16.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2FB60",
+    "station_name": "頭櫃山",
+    "latitude": 24.131608,
+    "longitude": 120.850769,
+    "temperature": 15.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9D0",
+    "station_name": "三隻寮",
+    "latitude": 24.094845,
+    "longitude": 120.853424,
+    "temperature": 20.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9E0",
+    "station_name": "國姓南港",
+    "latitude": 23.912878,
+    "longitude": 120.838415,
+    "temperature": 15.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9F0",
+    "station_name": "柑林",
+    "latitude": 24.020426,
+    "longitude": 120.838924,
+    "temperature": 22.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9G0",
+    "station_name": "百勝",
+    "latitude": 24.052912,
+    "longitude": 120.90121,
+    "temperature": 22.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M930",
+    "station_name": "石卓",
+    "latitude": 23.480516,
+    "longitude": 120.694154,
+    "temperature": 16.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M940",
+    "station_name": "日野賀",
+    "latitude": 23.435829,
+    "longitude": 120.719062,
+    "temperature": 19.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2M950",
+    "station_name": "太和",
+    "latitude": 23.540143,
+    "longitude": 120.694847,
+    "temperature": 15.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2K630",
+    "station_name": "荷苞",
+    "latitude": 23.65948,
+    "longitude": 120.587023,
+    "temperature": 23.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9H0",
+    "station_name": "苗改南投蜂場",
+    "latitude": 23.854353,
+    "longitude": 120.685345,
+    "temperature": 23.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2G9A0",
+    "station_name": "畜試所彰化",
+    "latitude": 23.862208,
+    "longitude": 120.549828,
+    "temperature": 23.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2E970",
+    "station_name": "八甲",
+    "latitude": 24.537566,
+    "longitude": 120.787798,
+    "temperature": 20.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9J0",
+    "station_name": "中台",
+    "latitude": 24.001373,
+    "longitude": 120.930591,
+    "temperature": 21.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9L0",
+    "station_name": "馬烈霸",
+    "latitude": 24.152982,
+    "longitude": 121.193613,
+    "temperature": 13.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9M0",
+    "station_name": "發祥",
+    "latitude": 24.155875,
+    "longitude": 121.156357,
+    "temperature": 19.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9N0",
+    "station_name": "仁愛東眼",
+    "latitude": 24.028656,
+    "longitude": 121.112349,
+    "temperature": 15.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9P0",
+    "station_name": "伊拿谷",
+    "latitude": 23.964991,
+    "longitude": 121.080118,
+    "temperature": 21.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9Q0",
+    "station_name": "北東眼山",
+    "latitude": 24.122721,
+    "longitude": 121.181145,
+    "temperature": 13.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9R0",
+    "station_name": "卓社",
+    "latitude": 23.889672,
+    "longitude": 120.991946,
+    "temperature": 17.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9S0",
+    "station_name": "龍南",
+    "latitude": 23.955305,
+    "longitude": 120.825039,
+    "temperature": 16.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2R970",
+    "station_name": "屏科大",
+    "latitude": 22.65006,
+    "longitude": 120.611193,
+    "temperature": 28.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9T0",
+    "station_name": "名間竹圍",
+    "latitude": 23.861675,
+    "longitude": 120.629436,
+    "temperature": 21.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "C2H9U0",
+    "station_name": "鳳鵬",
+    "latitude": 23.76569,
+    "longitude": 120.779931,
+    "temperature": 22.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF010",
+    "station_name": "國一N174K",
+    "latitude": 24.206657,
+    "longitude": 120.647035,
+    "temperature": 21.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG010",
+    "station_name": "國一N198K",
+    "latitude": 24.065639,
+    "longitude": 120.514899,
+    "temperature": 22.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAJ020",
+    "station_name": "國一N234K",
+    "latitude": 23.748078,
+    "longitude": 120.459788,
+    "temperature": 22.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL010",
+    "station_name": "國一N250K",
+    "latitude": 23.612038,
+    "longitude": 120.428737,
+    "temperature": 23.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD010",
+    "station_name": "國一S105K",
+    "latitude": 24.728088,
+    "longitude": 120.932448,
+    "temperature": 22.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE020",
+    "station_name": "國一S114K",
+    "latitude": 24.670593,
+    "longitude": 120.877616,
+    "temperature": 21.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE030",
+    "station_name": "國一S123K",
+    "latitude": 24.597708,
+    "longitude": 120.852523,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE040",
+    "station_name": "國一S132K",
+    "latitude": 24.526272,
+    "longitude": 120.812648,
+    "temperature": 21.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE050",
+    "station_name": "國一S152K",
+    "latitude": 24.377254,
+    "longitude": 120.74101,
+    "temperature": 21.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF020",
+    "station_name": "國一S162K",
+    "latitude": 24.297293,
+    "longitude": 120.687806,
+    "temperature": 21.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF030",
+    "station_name": "國一S169K",
+    "latitude": 24.238875,
+    "longitude": 120.680105,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF040",
+    "station_name": "國一S188K",
+    "latitude": 24.120299,
+    "longitude": 120.577587,
+    "temperature": 22.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG030",
+    "station_name": "國一S207K",
+    "latitude": 23.990053,
+    "longitude": 120.499939,
+    "temperature": 22.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE060",
+    "station_name": "國三N119K",
+    "latitude": 24.677199,
+    "longitude": 120.839196,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE070",
+    "station_name": "國三N151K",
+    "latitude": 24.441976,
+    "longitude": 120.673477,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG040",
+    "station_name": "國三N191K",
+    "latitude": 24.141006,
+    "longitude": 120.513338,
+    "temperature": 21.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG050",
+    "station_name": "國三N196K",
+    "latitude": 24.108907,
+    "longitude": 120.546322,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF050",
+    "station_name": "國三N208K",
+    "latitude": 24.067905,
+    "longitude": 120.652763,
+    "temperature": 22.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE560",
+    "station_name": "國一S144K",
+    "latitude": 24.438818,
+    "longitude": 120.770016,
+    "temperature": 20.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF950",
+    "station_name": "國一N158K",
+    "latitude": 24.334121,
+    "longitude": 120.708967,
+    "temperature": 21.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF960",
+    "station_name": "國三S175K",
+    "latitude": 24.253246,
+    "longitude": 120.58152,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF980",
+    "station_name": "國三N183K",
+    "latitude": 24.19538,
+    "longitude": 120.562148,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAH010",
+    "station_name": "國三N223K",
+    "latitude": 23.956874,
+    "longitude": 120.654227,
+    "temperature": 22.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAJ010",
+    "station_name": "國三N252K",
+    "latitude": 23.775877,
+    "longitude": 120.632472,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE080",
+    "station_name": "國三S140K",
+    "latitude": 24.524106,
+    "longitude": 120.716822,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE090",
+    "station_name": "國三S156K",
+    "latitude": 24.399738,
+    "longitude": 120.66131,
+    "temperature": 22.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF060",
+    "station_name": "國三S168K",
+    "latitude": 24.310274,
+    "longitude": 120.606299,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG060",
+    "station_name": "國三S202K",
+    "latitude": 24.094222,
+    "longitude": 120.595098,
+    "temperature": 22.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAH020",
+    "station_name": "國三S217K",
+    "latitude": 24.008587,
+    "longitude": 120.645062,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF090",
+    "station_name": "國四E5K",
+    "latitude": 24.298221,
+    "longitude": 120.634964,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA090",
+    "station_name": "國三甲005K",
+    "latitude": 25.003726,
+    "longitude": 121.589277,
+    "temperature": 24.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAC020",
+    "station_name": "國二E009K",
+    "latitude": 25.020014,
+    "longitude": 121.265475,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAB050",
+    "station_name": "國三N002K",
+    "latitude": 25.147619,
+    "longitude": 121.713466,
+    "temperature": 21.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAB030",
+    "station_name": "國三S004K",
+    "latitude": 25.116228,
+    "longitude": 121.680369,
+    "temperature": 22.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAB040",
+    "station_name": "國三S007K",
+    "latitude": 25.098727,
+    "longitude": 121.65957,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA030",
+    "station_name": "國三S010K",
+    "latitude": 25.081787,
+    "longitude": 121.639272,
+    "temperature": 24.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA040",
+    "station_name": "國三S016K",
+    "latitude": 25.034846,
+    "longitude": 121.607575,
+    "temperature": 23.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA050",
+    "station_name": "國三S037K",
+    "latitude": 24.984141,
+    "longitude": 121.462821,
+    "temperature": 23.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA060",
+    "station_name": "國三S042K",
+    "latitude": 24.961778,
+    "longitude": 121.422381,
+    "temperature": 23.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA070",
+    "station_name": "國三N046K",
+    "latitude": 24.952607,
+    "longitude": 121.387582,
+    "temperature": 24.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA990",
+    "station_name": "國一N039K",
+    "latitude": 25.066207,
+    "longitude": 121.373771,
+    "temperature": 22.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAC760",
+    "station_name": "國一高架N063K",
+    "latitude": 24.952048,
+    "longitude": 121.188097,
+    "temperature": 22.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD710",
+    "station_name": "國三N077K",
+    "latitude": 24.799064,
+    "longitude": 121.181827,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAC770",
+    "station_name": "國三N072K",
+    "latitude": 24.838161,
+    "longitude": 121.191163,
+    "temperature": 21.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAAD60",
+    "station_name": "國五S005K",
+    "latitude": 24.998202,
+    "longitude": 121.643708,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAAD70",
+    "station_name": "國五S006K",
+    "latitude": 24.991753,
+    "longitude": 121.64875,
+    "temperature": 23.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAAD80",
+    "station_name": "國五N008K",
+    "latitude": 24.985201,
+    "longitude": 121.659868,
+    "temperature": 22.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAAD90",
+    "station_name": "國五N013K",
+    "latitude": 24.949395,
+    "longitude": 121.697289,
+    "temperature": 22.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAUB30",
+    "station_name": "國五S031K",
+    "latitude": 24.820942,
+    "longitude": 121.774168,
+    "temperature": 24.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAUB40",
+    "station_name": "國五S041K",
+    "latitude": 24.736563,
+    "longitude": 121.773719,
+    "temperature": 23.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAUB50",
+    "station_name": "國五S047K",
+    "latitude": 24.677257,
+    "longitude": 121.786384,
+    "temperature": 23.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA080",
+    "station_name": "國三S054K",
+    "latitude": 24.940943,
+    "longitude": 121.315683,
+    "temperature": 23.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAC030",
+    "station_name": "國三N063K",
+    "latitude": 24.891285,
+    "longitude": 121.255387,
+    "temperature": 22.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD080",
+    "station_name": "國三N085K",
+    "latitude": 24.785096,
+    "longitude": 121.112895,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD090",
+    "station_name": "國三S103K",
+    "latitude": 24.76037,
+    "longitude": 120.952631,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAB010",
+    "station_name": "國一S001K",
+    "latitude": 25.11762,
+    "longitude": 121.720369,
+    "temperature": 22.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAB020",
+    "station_name": "國一S006K",
+    "latitude": 25.088729,
+    "longitude": 121.678671,
+    "temperature": 23.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA010",
+    "station_name": "國一N013K",
+    "latitude": 25.068524,
+    "longitude": 121.619925,
+    "temperature": 24.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAA020",
+    "station_name": "國一S026K",
+    "latitude": 25.078169,
+    "longitude": 121.488172,
+    "temperature": 23.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAC010",
+    "station_name": "國一S072K",
+    "latitude": 24.897595,
+    "longitude": 121.125987,
+    "temperature": 21.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD020",
+    "station_name": "國一N077K",
+    "latitude": 24.886763,
+    "longitude": 121.080688,
+    "temperature": 21.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD030",
+    "station_name": "國一S082K",
+    "latitude": 24.878431,
+    "longitude": 121.038489,
+    "temperature": 21.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD040",
+    "station_name": "國一S088K",
+    "latitude": 24.8462,
+    "longitude": 121.013191,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD050",
+    "station_name": "國一N094K",
+    "latitude": 24.799541,
+    "longitude": 121.000695,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD060",
+    "station_name": "國一S098K",
+    "latitude": 24.762369,
+    "longitude": 120.982894,
+    "temperature": 22.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL020",
+    "station_name": "國一S262K",
+    "latitude": 23.51409,
+    "longitude": 120.394928,
+    "temperature": 22.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL030",
+    "station_name": "國一N268K",
+    "latitude": 23.46259,
+    "longitude": 120.367726,
+    "temperature": 23.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL040",
+    "station_name": "國一N273K",
+    "latitude": 23.418417,
+    "longitude": 120.346896,
+    "temperature": 24.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN010",
+    "station_name": "國一N288K",
+    "latitude": 23.307846,
+    "longitude": 120.281937,
+    "temperature": 25.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN020",
+    "station_name": "國一S306K",
+    "latitude": 23.154587,
+    "longitude": 120.222474,
+    "temperature": 24.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN040",
+    "station_name": "國一N323K",
+    "latitude": 23.01355,
+    "longitude": 120.241377,
+    "temperature": 25.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAP010",
+    "station_name": "國一S342K",
+    "latitude": 22.847321,
+    "longitude": 120.286935,
+    "temperature": 25.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAP020",
+    "station_name": "國一S346K",
+    "latitude": 22.81399,
+    "longitude": 120.306103,
+    "temperature": 26.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAP040",
+    "station_name": "國一N361K",
+    "latitude": 22.682326,
+    "longitude": 120.320557,
+    "temperature": 25.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL050",
+    "station_name": "國三N279K",
+    "latitude": 23.597872,
+    "longitude": 120.515216,
+    "temperature": 23.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL070",
+    "station_name": "國三N295K",
+    "latitude": 23.470361,
+    "longitude": 120.491261,
+    "temperature": 23.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAM900",
+    "station_name": "國三S290K",
+    "latitude": 23.505867,
+    "longitude": 120.482631,
+    "temperature": 24.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAV270",
+    "station_name": "國一S336K",
+    "latitude": 22.89593,
+    "longitude": 120.263097,
+    "temperature": 26.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN150",
+    "station_name": "國一N315K",
+    "latitude": 23.08526,
+    "longitude": 120.24383,
+    "temperature": 25.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAV280",
+    "station_name": "國三S378K",
+    "latitude": 22.82773,
+    "longitude": 120.407455,
+    "temperature": 26.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL080",
+    "station_name": "國三N303K",
+    "latitude": 23.413742,
+    "longitude": 120.444389,
+    "temperature": 24.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN060",
+    "station_name": "國三S311K",
+    "latitude": 23.34815,
+    "longitude": 120.430789,
+    "temperature": 24.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN070",
+    "station_name": "國三S329K",
+    "latitude": 23.214538,
+    "longitude": 120.347743,
+    "temperature": 24.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN080",
+    "station_name": "國三N336K",
+    "latitude": 23.156484,
+    "longitude": 120.336914,
+    "temperature": 25.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN090",
+    "station_name": "國三S342K",
+    "latitude": 23.108456,
+    "longitude": 120.319446,
+    "temperature": 25.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN100",
+    "station_name": "國三S366K",
+    "latitude": 22.909476,
+    "longitude": 120.343284,
+    "temperature": 25.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAP060",
+    "station_name": "國三S385K",
+    "latitude": 22.769552,
+    "longitude": 120.436379,
+    "temperature": 26.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAQ020",
+    "station_name": "國三S415K",
+    "latitude": 22.569782,
+    "longitude": 120.519952,
+    "temperature": 27.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAQ010",
+    "station_name": "國三N425K",
+    "latitude": 22.482061,
+    "longitude": 120.523624,
+    "temperature": 27.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL100",
+    "station_name": "西濱S267K",
+    "latitude": 23.417568,
+    "longitude": 120.15477,
+    "temperature": 23.3,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD100",
+    "station_name": "西濱N066K",
+    "latitude": 24.897357,
+    "longitude": 120.956688,
+    "temperature": 22.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAD110",
+    "station_name": "西濱S082K",
+    "latitude": 24.753481,
+    "longitude": 120.896827,
+    "temperature": 21.9,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE100",
+    "station_name": "西濱N107K",
+    "latitude": 24.597551,
+    "longitude": 120.731211,
+    "temperature": 21.2,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAE110",
+    "station_name": "西濱S129K",
+    "latitude": 24.44895,
+    "longitude": 120.634622,
+    "temperature": 22.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAF100",
+    "station_name": "西濱N151K",
+    "latitude": 24.277713,
+    "longitude": 120.539516,
+    "temperature": 21.8,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG070",
+    "station_name": "西濱S173K",
+    "latitude": 24.109847,
+    "longitude": 120.426423,
+    "temperature": 22.0,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG080",
+    "station_name": "西濱S189K",
+    "latitude": 23.989603,
+    "longitude": 120.361463,
+    "temperature": 21.5,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAG090",
+    "station_name": "西濱N210K",
+    "latitude": 23.845282,
+    "longitude": 120.285103,
+    "temperature": 21.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAJ030",
+    "station_name": "西濱N222K",
+    "latitude": 23.73948,
+    "longitude": 120.248007,
+    "temperature": 21.7,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAL090",
+    "station_name": "西濱S257K",
+    "latitude": 23.504025,
+    "longitude": 120.163753,
+    "temperature": 23.6,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN110",
+    "station_name": "西濱S280K",
+    "latitude": 23.30695,
+    "longitude": 120.140816,
+    "temperature": 23.1,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  },
+  {
+    "station_id": "CAN120",
+    "station_name": "西濱N304K",
+    "latitude": 23.10519,
+    "longitude": 120.078614,
+    "temperature": 23.4,
+    "obs_time": "2026-02-24T16:10:00+08:00"
+  }
+]
